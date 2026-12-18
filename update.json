@@ -2,10 +2,10 @@
   "appName": "Spoken English",
   "packageName": "com.english.aonik",
   "versionCode": 3,
-  "versionName": "1.1.1",
+  "versionName": "1.1.0",
   "minSupportedVersion": 2,
-  "updateAvailable": true,
-  "forceUpdate": true,
+  "updateAvailable": false,
+  "forceUpdate": false,
   "title": "New Update Available!",
   "message": "A new version of Spoken English is now available. Please update your app to continue using it.",
   "apkUrl": "https://www.mediafire.com/file/92zuxfo6ucqd412/release.apk/file"
