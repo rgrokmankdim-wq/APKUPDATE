@@ -1,0 +1,12 @@
+{
+  "appName": "Spoken English",
+  "packageName": "com.english.aonik",
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "minSupportedVersion": 1,
+  "updateAvailable": true,
+  "forceUpdate": false,
+  "title": "Update Available!",
+  "message": "A new update is available.",
+  "apkUrl": "PASTE_YOUR_APK_URL_HERE"
+}
