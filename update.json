@@ -3,10 +3,10 @@
   "packageName": "com.english.aonik",
   "versionCode": 2,
   "versionName": "1.1.0",
-  "minSupportedVersion": 1,
-  "updateAvailable": false,
-  "forceUpdate": false,
-  "title": "Update Available!",
-  "message": "A new update is available.",
+  "minSupportedVersion": 2,
+  "updateAvailable": true,
+  "forceUpdate": true,
+  "title": "New Update Available!",
+  "message": "A new version of Spoken English is now available. Please update your app to continue using it.",
   "apkUrl": "PASTE_YOUR_APK_URL_HERE"
 }
